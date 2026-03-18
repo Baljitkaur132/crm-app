@@ -1,0 +1,13 @@
+<div>
+  <strong><%= customer.full_name %></strong><br>
+
+  <% if customer.image.attached? %>
+    <%= image_tag customer.image, width: 120 %><br>
+  <% end %>
+
+  Phone: <%= customer.phone_number %><br>
+  Email: <%= customer.email_address.presence || "No Email" %><br>
+  Notes: <%= customer.notes %>
+</div>
+
+<hr>
